@@ -1,0 +1,4 @@
+project_id = "zceiovszpdazapazofpu"
+
+[functions.get-event]
+verify_jwt = false
